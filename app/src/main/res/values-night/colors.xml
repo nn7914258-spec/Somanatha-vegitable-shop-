@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Mode Palette (exact :root variables from original HTML) -->
+    <color name="app_bg">#06070B</color>
+    <color name="app_bg_glow_cyan">#2400E5FF</color>
+    <color name="app_bg_glow_pink">#22FF3D81</color>
+    <color name="app_bg_glow_green">#1C10B981</color>
+    <color name="card_bg">#F00D1018</color>
+    <color name="soft_panel_bg">#0AFFFFFF</color>
+    <color name="control_bg">#0DFFFFFF</color>
+    <color name="input_bg">#0AFFFFFF</color>
+    <color name="calc_key_bg">#1AFFFFFF</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_muted">#8B93A7</color>
+    <color name="line_color">#1AFFFFFF</color>
+    <color name="summary_count_color">#67E8F9</color>
+    <color name="summary_total_color">#34D399</color>
+    <color name="history_ref_color">#67E8F9</color>
+    <color name="status_bar_color">#06070B</color>
+</resources>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core Brand & Accent Colors (exact from original HTML) -->
+    <color name="accent_cyan">#00E5FF</color>
+    <color name="accent_cyan_bg">#1A00E5FF</color>
+    <color name="accent_cyan_border">#3300E5FF</color>
+    <color name="accent_cyan_result_bg">#1400E5FF</color>
+    <color name="accent_purple">#7C4DFF</color>
+    <color name="accent_pink">#FF3D81</color>
+    <color name="accent_green">#10B981</color>
+    <color name="accent_red">#EF4444</color>
+    <color name="accent_slate">#475569</color>
+    <color name="accent_switch_on">#06B6D4</color>
+    <color name="toast_bg">#0B1020</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Light Mode Palette (body.light-mode) -->
+    <color name="app_bg">#F4F7FB</color>
+    <color name="app_bg_glow_cyan">#1F00E5FF</color>
+    <color name="app_bg_glow_pink">#1FFF3D81</color>
+    <color name="app_bg_glow_green">#1A10B981</color>
+    <color name="card_bg">#F5FFFFFF</color>
+    <color name="soft_panel_bg">#0A111827</color>
+    <color name="control_bg">#0F111827</color>
+    <color name="input_bg">#0A111827</color>
+    <color name="calc_key_bg">#14111827</color>
+    <color name="text_primary">#111827</color>
+    <color name="text_muted">#6B7280</color>
+    <color name="line_color">#1F111827</color>
+    <color name="summary_count_color">#0284C7</color>
+    <color name="summary_total_color">#059669</color>
+    <color name="history_ref_color">#0284C7</color>
+    <color name="status_bar_color">#F4F7FB</color>
+
+    <!-- Vegetable Shop Payment Poster (always light crisp green poster) -->
+    <color name="poster_bg">#F7FFF9</color>
+    <color name="poster_card">#FFFFFF</color>
+    <color name="poster_border_outer">#086438</color>
+    <color name="poster_border_inner">#087344</color>
+    <color name="poster_green_dark">#064426</color>
+    <color name="poster_green_pill">#075B35</color>
+    <color name="poster_green_footer">#064D2C</color>
+    <color name="poster_green_sub">#4D861E</color>
+    <color name="poster_text_dark">#073B22</color>
+    <color name="poster_text_upi">#183C2A</color>
+    <color name="poster_detail_bg">#EFFAF2</color>
+    <color name="poster_detail_border">#B8D9C2</color>
+    <color name="poster_detail_label">#47745A</color>
+    <color name="poster_msg_border">#087044</color>
+    <color name="poster_msg_text">#075C3D</color>
+    <color name="poster_divider">#71947A</color>
+    <color name="poster_highlight_orange">#B45B17</color>
+
+    <!-- Vegetable Profit Calculator Palette (exact from original HTML) -->
+    <color name="veg_bg">#F2FFF5</color>
+    <color name="veg_hero_start">#E8FFF0</color>
+    <color name="veg_hero_end">#F8FFF9</color>
+    <color name="veg_border">#D8EADC</color>
+    <color name="veg_input_border">#CFE4D3</color>
+    <color name="veg_input_bg">#FBFFFC</color>
+    <color name="veg_title">#0F7A36</color>
+    <color name="veg_text">#12301F</color>
+    <color name="veg_label">#244232</color>
+    <color name="veg_muted">#5C7166</color>
+    <color name="veg_stat_bg">#F8FFFA</color>
+    <color name="veg_ghost_bg">#EEF7F0</color>
+    <color name="veg_ghost_text">#175131</color>
+    <color name="veg_divider">#E2F0E5</color>
+    <color name="veg_blue">#2563EB</color>
+    <color name="veg_green">#16A34A</color>
+    <color name="veg_green_bright">#22C55E</color>
+    <color name="veg_red">#DC2626</color>
+    <color name="veg_red_bright">#EF4444</color>
+    <color name="veg_purple">#7C4DFF</color>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Somanatha Vegetable Shop Pay",
+  "description": "Native Android Java and XML UPI QR payment app for Somanatha Vegetable Shop with 6 UPI slots, custom QR poster, payment history, calculator, vegetable profit/loss tracker, and Firebase Auth & Realtime Database sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
